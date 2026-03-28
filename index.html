@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Scottsdale, Arizona Businesses For Sale | Buy Scottsdale, Arizona Businesses at BizQuest — Professional restaurant services you can trust</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root {
+  --primary: #dc2626;
+  --primary-dark: #991b1b;
+  --accent: #fbbf24;
+  --bg: #0f0f0f;
+  --text: #f5f0ea;
+  --text-muted: #a09888;
+  --card-bg: #1a1a1a;
+}
+*, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+html { scroll-behavior: smooth; font-size: 16px; }
+body { font-family: 'Inter', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; -webkit-font-smoothing: antialiased; }
+h1, h2, h3, h4 { font-family: 'Playfair Display', serif; font-weight: 700; line-height: 1.2; }
+a { color: var(--primary); text-decoration: none; transition: color 0.3s; }
+a:hover { color: var(--accent); }
+img { max-width: 100%; display: block; }
+.container { max-width: 1140px; margin: 0 auto; padding: 0 24px; }
+.section { padding: 100px 0; }
+.section-label { font-family: 'Inter', sans-serif; font-size: 0.75rem; font-weight: 600; letter-spacing: 3px; text-transform: uppercase; color: var(--primary); margin-bottom: 12px; }
+.section-title { font-size: clamp(2rem, 5vw, 3rem); margin-bottom: 20px; }
+.section-subtitle { color: var(--text-muted); font-size: 1.1rem; max-width: 560px; font-weight: 300; }
+.btn { display: inline-block; padding: 16px 40px; font-family: 'Inter', sans-serif; font-size: 0.85rem; font-weight: 600; letter-spacing: 2px; text-transform: uppercase; border: none; cursor: pointer; transition: all 0.3s ease; }
+.btn-primary { background: var(--primary); color: var(--bg); }
+.btn-primary:hover { background: var(--accent); color: var(--bg); transform: translateY(-2px); box-shadow: 0 8px 30px rgba(212,160,84,0.3); }
+.btn-outline { background: transparent; color: var(--primary); border: 1px solid var(--primary); }
+.btn-outline:hover { background: var(--primary); color: var(--bg); }
+.divider { width: 60px; height: 2px; background: var(--primary); margin: 24px 0; }
+
+/* Hero */
+.hero { min-height: 100vh; display: flex; align-items: center; justify-content: center; text-align: center; position: relative; background: linear-gradient(180deg, rgba(15,15,15,0.3) 0%, var(--bg) 100%), radial-gradient(ellipse at 50% 30%, rgba(212,160,84,0.08) 0%, transparent 70%); }
+.hero::before { content: ''; position: absolute; top: 0; left: 0; right: 0; bottom: 0; background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="100" height="100"><rect fill="none" stroke="rgba(212,160,84,0.04)" stroke-width="0.5" width="100" height="100"/></svg>'); }
+.hero-content { position: relative; z-index: 1; }
+.hero-label { font-size: 0.8rem; font-weight: 500; letter-spacing: 4px; text-transform: uppercase; color: var(--primary); margin-bottom: 24px; }
+.hero h1 { font-size: clamp(3rem, 8vw, 6rem); margin-bottom: 20px; background: linear-gradient(135deg, var(--text) 0%, var(--primary) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
+.hero p { font-size: 1.2rem; color: var(--text-muted); max-width: 500px; margin: 0 auto 40px; font-weight: 300; }
+.hero .btn + .btn { margin-left: 16px; }
+
+/* Nav */
+.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; padding: 20px 0; transition: all 0.4s ease; }
+.nav.scrolled { background: rgba(15,15,15,0.95); backdrop-filter: blur(20px); padding: 14px 0; border-bottom: 1px solid rgba(212,160,84,0.1); }
+.nav-inner { display: flex; align-items: center; justify-content: space-between; }
+.nav-brand { font-family: 'Playfair Display', serif; font-size: 1.4rem; color: var(--text); font-weight: 700; }
+.nav-links { display: flex; gap: 32px; list-style: none; }
+.nav-links a { color: var(--text-muted); font-size: 0.85rem; font-weight: 500; letter-spacing: 1px; text-transform: uppercase; transition: color 0.3s; }
+.nav-links a:hover { color: var(--primary); }
+.nav-toggle { display: none; background: none; border: none; cursor: pointer; padding: 8px; }
+.nav-toggle span { display: block; width: 24px; height: 2px; background: var(--text); margin: 5px 0; transition: all 0.3s; }
+
+/* Menu Highlights */
+.menu-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 60px; }
+.menu-card { background: var(--card-bg); border: 1px solid rgba(212,160,84,0.1); padding: 40px 32px; text-align: center; transition: all 0.4s ease; position: relative; overflow: hidden; }
+.menu-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, transparent, var(--primary), transparent); opacity: 0; transition: opacity 0.4s; }
+.menu-card:hover { transform: translateY(-4px); border-color: rgba(212,160,84,0.3); }
+.menu-card:hover::before { opacity: 1; }
+.menu-card-icon { font-size: 2.5rem; margin-bottom: 20px; }
+.menu-card h3 { font-size: 1.3rem; margin-bottom: 12px; }
+.menu-card p { color: var(--text-muted); font-size: 0.95rem; font-weight: 300; }
+
+/* About */
+.about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; margin-top: 60px; }
+.about-image { aspect-ratio: 4/5; background: linear-gradient(135deg, var(--card-bg) 0%, rgba(212,160,84,0.1) 100%); border: 1px solid rgba(212,160,84,0.15); display: flex; align-items: center; justify-content: center; }
+.about-image-placeholder { font-family: 'Playfair Display', serif; font-size: 3rem; color: var(--primary); opacity: 0.4; }
+.about-text { font-size: 1.05rem; color: var(--text-muted); margin-bottom: 32px; font-weight: 300; }
+
+/* Hours & Location */
+.hours-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; margin-top: 60px; }
+.hours-card { background: var(--card-bg); border: 1px solid rgba(212,160,84,0.1); padding: 48px 40px; }
+.hours-card h3 { font-size: 1.5rem; margin-bottom: 24px; }
+.hours-list { list-style: none; }
+.hours-list li { padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.05); color: var(--text-muted); font-size: 0.95rem; display: flex; justify-content: space-between; }
+.hours-list li span { color: var(--text); }
+.map-container { aspect-ratio: 1; background: var(--card-bg); border: 1px solid rgba(212,160,84,0.1); overflow: hidden; }
+.map-container iframe { width: 100%; height: 100%; border: 0; }
+
+/* Contact */
+.contact { text-align: center; }
+.contact-info { display: flex; justify-content: center; gap: 60px; margin-top: 48px; flex-wrap: wrap; }
+.contact-item { text-align: center; }
+.contact-item-label { font-size: 0.75rem; letter-spacing: 2px; text-transform: uppercase; color: var(--primary); margin-bottom: 8px; }
+.contact-item-value { font-size: 1.2rem; color: var(--text); }
+.contact-item-value a { color: var(--text); }
+.contact-item-value a:hover { color: var(--primary); }
+
+/* Footer */
+.footer { background: var(--card-bg); border-top: 1px solid rgba(212,160,84,0.1); padding: 48px 0; }
+.footer-inner { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; }
+.footer-copy { color: var(--text-muted); font-size: 0.85rem; }
+.footer-credit { color: var(--text-muted); font-size: 0.75rem; }
+.footer-credit a { color: var(--text-muted); }
+.footer-credit a:hover { color: var(--primary); }
+
+/* Mobile */
+@media (max-width: 768px) {
+  .section { padding: 72px 0; }
+  .nav-links { display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0; background: rgba(15,15,15,0.98); flex-direction: column; align-items: center; justify-content: center; gap: 24px; }
+  .nav-links.active { display: flex; }
+  .nav-toggle { display: block; z-index: 1001; }
+  .menu-grid { grid-template-columns: 1fr; gap: 20px; }
+  .about-grid { grid-template-columns: 1fr; gap: 40px; }
+  .hours-grid { grid-template-columns: 1fr; gap: 24px; }
+  .hero .btn { display: block; margin: 8px auto; max-width: 280px; }
+  .hero .btn + .btn { margin-left: auto; }
+  .contact-info { flex-direction: column; gap: 32px; }
+  .footer-inner { flex-direction: column; text-align: center; }
+}
+@media (max-width: 480px) {
+  .hero h1 { font-size: 2.5rem; }
+  .menu-card { padding: 28px 20px; }
+  .hours-card { padding: 32px 24px; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navigation -->
+<nav class="nav" id="nav">
+  <div class="container nav-inner">
+    <a href="#" class="nav-brand">Scottsdale, Arizona Businesses For Sale | Buy Scottsdale, Arizona Businesses at BizQuest</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#hours">Hours</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-content">
+    <p class="hero-label">City, ST</p>
+    <h1>Scottsdale, Arizona Businesses For Sale | Buy Scottsdale, Arizona Businesses at BizQuest</h1>
+    <p>Professional restaurant services you can trust</p>
+    <a href="#menu" class="btn btn-primary">View Our Menu</a>
+    <a href="tel:(555) 000-0000" class="btn btn-outline">Reserve a Table</a>
+  </div>
+</section>
+
+<!-- Menu Highlights -->
+<section class="section" id="menu">
+  <div class="container">
+    <p class="section-label">Our Menu</p>
+    <h2 class="section-title">Signature Offerings</h2>
+    <p class="section-subtitle">Crafted with the finest ingredients and served with passion.</p>
+    <div class="menu-grid">
+      <div class="menu-card">
+        <div class="menu-card-icon">&#9734;</div>
+        <h3>Dine-In</h3>
+        <p>Prepared fresh daily with locally sourced ingredients and time-honored recipes.</p>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-icon">&#9734;</div>
+        <h3>Takeout</h3>
+        <p>A guest favorite crafted to perfection with our signature touch.</p>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-icon">&#9734;</div>
+        <h3>Delivery</h3>
+        <p>Fresh, vibrant, and bursting with flavor in every bite.</p>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-icon">&#9734;</div>
+        <h3>Catering</h3>
+        <p>Perfect for any occasion, made with care and attention to detail.</p>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-icon">&#9734;</div>
+        <h3>Private Events</h3>
+        <p>Convenient and delicious, brought right to your door.</p>
+      </div>
+      <div class="menu-card">
+        <div class="menu-card-icon">&#9734;</div>
+        <h3>Bar Service</h3>
+        <p>Join us for an unforgettable dining experience in our warm atmosphere.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section class="section" id="about" style="background: var(--card-bg);">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image">
+        <span class="about-image-placeholder">&#10022;</span>
+      </div>
+      <div>
+        <p class="section-label">Our Story</p>
+        <h2 class="section-title">A Tradition of Excellence</h2>
+        <div class="divider"></div>
+        <p class="about-text">Scottsdale, Arizona Businesses For Sale | Buy Scottsdale, Arizona Businesses at BizQuest is a trusted restaurant serving the local area. With years of experience and a commitment to quality, we deliver reliable results every time.</p>
+        <a href="#contact" class="btn btn-primary">Get in Touch</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Hours & Location -->
+<section class="section" id="hours">
+  <div class="container">
+    <p class="section-label">Visit Us</p>
+    <h2 class="section-title">Hours &amp; Location</h2>
+    <p class="section-subtitle">We look forward to welcoming you.</p>
+    <div class="hours-grid">
+      <div class="hours-card">
+        <h3>Hours</h3>
+        <ul class="hours-list">
+          <li>Mon-Fri 8am-6pm, Sat 9am-3pm</li>
+        </ul>
+        <div style="margin-top: 32px;">
+          <h3>Location</h3>
+          <p style="color: var(--text-muted); margin-top: 12px;">123 Main Street<br>City, ST</p>
+        </div>
+      </div>
+      <div class="map-container">
+        <div style="display:flex;align-items:center;justify-content:center;height:100%;color:#999;font-size:0.9rem;">Google Maps Embed</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section class="section contact" id="contact" style="background: var(--card-bg);">
+  <div class="container">
+    <p class="section-label">Contact</p>
+    <h2 class="section-title">Get in Touch</h2>
+    <p class="section-subtitle" style="margin: 0 auto;">We'd love to hear from you. Reach out for reservations or any questions.</p>
+    <div class="contact-info">
+      <div class="contact-item">
+        <p class="contact-item-label">Phone</p>
+        <p class="contact-item-value"><a href="tel:(555) 000-0000">(555) 000-0000</a></p>
+      </div>
+      <div class="contact-item">
+        <p class="contact-item-label">Email</p>
+        <p class="contact-item-value"><a href="mailto:info@example.com">info@example.com</a></p>
+      </div>
+      <div class="contact-item">
+        <p class="contact-item-label">Address</p>
+        <p class="contact-item-value">123 Main Street, City, ST</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="container footer-inner">
+    <p class="footer-copy">&copy; 2026 Scottsdale, Arizona Businesses For Sale | Buy Scottsdale, Arizona Businesses at BizQuest. All rights reserved.</p>
+    <p class="footer-credit">Website by <a href="https://axiom.bot" target="_blank" rel="noopener">AXIOM</a></p>
+  </div>
+</footer>
+
+<script>
+// Nav scroll effect
+const nav = document.getElementById('nav');
+window.addEventListener('scroll', () => {
+  nav.classList.toggle('scrolled', window.scrollY > 60);
+});
+// Mobile toggle
+const toggle = document.getElementById('navToggle');
+const links = document.getElementById('navLinks');
+toggle.addEventListener('click', () => {
+  links.classList.toggle('active');
+});
+links.querySelectorAll('a').forEach(a => {
+  a.addEventListener('click', () => links.classList.remove('active'));
+});
+</script>
+</body>
+</html>
